@@ -1,0 +1,24 @@
+{
+  "name": "weather-app",
+  "version": "0.0.0",
+  "private": true,
+  "homepage": "https://NilayDaa.github.io/weatherapp",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "axios": "^1.4.0",
+    "@chakra-ui/react": "^2.8.1",
+    "@chakra-ui/icons": "^2.0.17"
+  },
+  "devDependencies": {
+    "vite": "^4.4.9",
+    "gh-pages": "^5.0.0",
+    "@vitejs/plugin-react": "^3.1.0"
+  }
+}
